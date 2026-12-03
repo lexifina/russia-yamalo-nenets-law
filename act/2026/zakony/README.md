@@ -1,11 +1,20 @@
 # Yamalo-Nenets Autonomous Okrug: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 11 versions, from 2026-02-25 (latest in force: 2026-10-27) · <http://publication.pravo.gov.ru/documents/block/region89>
+Законы 2026 · 12 versions, from 2026-02-25 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region89>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Закон № 1-ЗАО | [1-zao.md](1-zao.md) | 0 |  |
 | Закон № 10-ЗАО | [10-zao.md](10-zao.md) | 0 |  |
+| Закон № 100-ЗАО | [100-zao.md](100-zao.md) | 1 | 2026-12-02 |
+| Закон № 101-ЗАО | [101-zao.md](101-zao.md) | 1 | 2026-12-02 |
+| Закон № 102-ЗАО | [102-zao.md](102-zao.md) | 1 | 2026-12-02 |
+| Закон № 103-ЗАО | [103-zao.md](103-zao.md) | 1 | 2026-12-02 |
+| Закон № 104-ЗАО | [104-zao.md](104-zao.md) | 1 | 2026-12-02 |
+| Закон № 105-ЗАО | [105-zao.md](105-zao.md) | 1 | 2026-12-02 |
+| Закон № 106-ЗАО | [106-zao.md](106-zao.md) | 1 | 2026-12-02 |
+| Закон № 107-ЗАО | [107-zao.md](107-zao.md) | 1 | 2026-12-02 |
+| Закон № 108-ЗАО | [108-zao.md](108-zao.md) | 1 | 2026-12-02 |
 | Закон № 11-ЗАО | [11-zao.md](11-zao.md) | 0 |  |
 | Закон № 12-ЗАО | [12-zao.md](12-zao.md) | 0 |  |
 | Закон № 13-ЗАО | [13-zao.md](13-zao.md) | 0 |  |
@@ -97,3 +106,7 @@
 | Закон № 92-ЗАО | [92-zao.md](92-zao.md) | 1 | 2026-10-27 |
 | Закон № 93-ЗАО | [93-zao.md](93-zao.md) | 1 | 2026-10-27 |
 | Закон № 94-ЗАО | [94-zao.md](94-zao.md) | 1 | 2026-10-27 |
+| Закон № 96-ЗАО | [96-zao.md](96-zao.md) | 1 | 2026-12-02 |
+| Закон № 97-ЗАО | [97-zao.md](97-zao.md) | 1 | 2026-12-02 |
+| Закон № 98-ЗАО | [98-zao.md](98-zao.md) | 1 | 2026-12-02 |
+| Закон № 99-ЗАО | [99-zao.md](99-zao.md) | 1 | 2026-12-02 |
