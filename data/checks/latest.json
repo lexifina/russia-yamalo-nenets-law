@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:19:26Z",
+ "generated": "2026-12-03T06:19:00Z",
  "latest": {
   "pravo-yamalo-nenets|russia/yamalo-nenets/acts": {
    "attempt": 1,
@@ -12,26 +12,44 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1529,
+    "checked": 1542,
     "current": 1529,
     "gone": 0,
     "held": 1529,
     "newest_in_repo": "2026-10-27",
-    "pending": 0,
+    "pending": 13,
     "repo": 1529,
-    "source_in_scope": 1529
+    "source_in_scope": 1542
    },
-   "check_id": "ru-pravo-yamalo-nenets-20261202T061047Z",
-   "commits": null,
+   "check_id": "ru-pravo-yamalo-nenets-20261203T060952Z",
+   "commits": {
+    "count": 2,
+    "from": "314457a1764737572ce19cd6f3b5cd1898c08ac0",
+    "to": "51d0771d7cbfdc0532aa13b0f86d917ee6cffe95"
+   },
    "corpus": "russia/yamalo-nenets/acts",
    "error": null,
-   "finished": "2026-12-02T06:11:24Z",
+   "finished": "2026-12-03T06:10:46Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region89: 1529 law-type documents listed (every page read); 1529 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region89: 1542 law-type documents listed (every page read); 1529 held here; 13 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "8900202612020002",
+     "8900202612020003",
+     "8900202612020004",
+     "8900202612020005",
+     "8900202612020006",
+     "8900202612020007",
+     "8900202612020008",
+     "8900202612020009",
+     "8900202612020010",
+     "8900202612020011",
+     "8900202612020012",
+     "8900202612020013",
+     "8900202612020014"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +57,40 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "8900202612020002",
+     "8900202612020003",
+     "8900202612020004",
+     "8900202612020005",
+     "8900202612020006",
+     "8900202612020007",
+     "8900202612020008",
+     "8900202612020009",
+     "8900202612020010",
+     "8900202612020011",
+     "8900202612020012",
+     "8900202612020013",
+     "8900202612020014"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1529 law-type documents in block region89; newest published 2026-10-27",
+   "snapshot": "1542 law-type documents in block region89; newest published 2026-12-02",
    "source": "pravo-yamalo-nenets",
-   "started": "2026-12-02T06:10:47Z",
+   "started": "2026-12-03T06:09:52Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261203-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +99,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 164,
+    "versions_checked": 165,
     "versions_differ": 0
    }
   }
