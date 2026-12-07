@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:25:13Z",
+ "generated": "2026-12-07T06:22:01Z",
  "latest": {
   "pravo-yamalo-nenets|russia/yamalo-nenets/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1542,
     "source_in_scope": 1542
    },
-   "check_id": "ru-pravo-yamalo-nenets-20261206T061702Z",
+   "check_id": "ru-pravo-yamalo-nenets-20261207T061335Z",
    "commits": null,
    "corpus": "russia/yamalo-nenets/acts",
    "error": null,
-   "finished": "2026-12-06T06:17:40Z",
+   "finished": "2026-12-07T06:14:12Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region89: 1542 law-type documents listed (every page read); 1542 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1542 law-type documents in block region89; newest published 2026-12-02",
    "source": "pravo-yamalo-nenets",
-   "started": "2026-12-06T06:17:02Z",
+   "started": "2026-12-07T06:13:35Z",
    "unexplained": 0,
    "update": {
     "parts": []
