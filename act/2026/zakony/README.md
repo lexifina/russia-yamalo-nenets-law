@@ -1,6 +1,6 @@
 # Yamalo-Nenets Autonomous Okrug: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 12 versions, from 2026-02-25 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region89>
+Законы 2026 · 13 versions, from 2026-02-25 (latest in force: 2026-12-08) · <http://publication.pravo.gov.ru/documents/block/region89>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -15,6 +15,7 @@
 | Закон № 106-ЗАО | [106-zao.md](106-zao.md) | 1 | 2026-12-02 |
 | Закон № 107-ЗАО | [107-zao.md](107-zao.md) | 1 | 2026-12-02 |
 | Закон № 108-ЗАО | [108-zao.md](108-zao.md) | 1 | 2026-12-02 |
+| Закон № 109-ЗАО | [109-zao.md](109-zao.md) | 1 | 2026-12-08 |
 | Закон № 11-ЗАО | [11-zao.md](11-zao.md) | 0 |  |
 | Закон № 12-ЗАО | [12-zao.md](12-zao.md) | 0 |  |
 | Закон № 13-ЗАО | [13-zao.md](13-zao.md) | 0 |  |
