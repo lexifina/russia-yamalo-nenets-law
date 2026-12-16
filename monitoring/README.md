@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Yamalo-Nenets Autonomous Okrug only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-15 15:06 UTC, Yamalo-Nenets Autonomous Okrug: Official Internet Portal of Legal Information (region89): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-16 15:06 UTC, Yamalo-Nenets Autonomous Okrug: Official Internet Portal of Legal Information (region89): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t150604z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 14:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t140615z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 13:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t130602z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 12:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t120604z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 11:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t110601z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 10:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t100601z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 09:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t090605z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 08:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t080601z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 05:11](checks/2026-12.md#ru-pravo-yamalo-nenets-20261216t051152z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 15:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261215t150624z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 14:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261215t140633z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 13:06](checks/2026-12.md#ru-pravo-yamalo-nenets-20261215t130618z) | pravo-yamalo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
