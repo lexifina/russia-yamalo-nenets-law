@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:12:38Z",
+ "generated": "2026-12-16T15:12:59Z",
  "latest": {
   "pravo-yamalo-nenets|russia/yamalo-nenets/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-yamalo-nenets-20261215T150624Z",
+   "check_id": "ru-pravo-yamalo-nenets-20261216T150604Z",
    "commits": null,
    "corpus": "russia/yamalo-nenets/acts",
    "error": "RuntimeError: russia-yamalo-nenets-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-15T15:06:26Z",
+   "finished": "2026-12-16T15:06:05Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-yamalo-nenets",
-   "started": "2026-12-15T15:06:24Z",
+   "started": "2026-12-16T15:06:04Z",
    "unexplained": 0,
    "verify": null
   }
